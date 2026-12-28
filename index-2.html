@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111110">
+<meta name="description" content="Mahmud Zuhdy — a multimedia designer and content creator specialising in graphic design, video editing and motion graphics.">
+<title>MAXBLO — Mahmud Zuhdy | Creative Portfolio</title>
+<style>
+:root{--ink:#111110;--panel:#191918;--paper:#eeeae3;--muted:#a09d96;--line:#383733;--accent:#ff6843;--max:1320px;--pad:clamp(22px,5vw,80px)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--ink);color:var(--paper);font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}button,a{font:inherit}a{color:inherit;text-decoration:none}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:5px}::selection{background:var(--accent);color:var(--ink)}img{display:block;width:100%;height:100%;object-fit:cover}
+.wrap{max-width:var(--max);padding-inline:var(--pad);margin:auto}.eyebrow{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.16em}.muted{color:var(--muted)}.accent{color:var(--accent)}.section-heading{font-size:clamp(44px,7vw,92px);line-height:.95;letter-spacing:-.075em;margin:0;font-weight:800}.arrow{font-size:18px;line-height:1}.btn{display:inline-flex;align-items:center;justify-content:center;gap:22px;min-height:48px;border:1px solid var(--line);padding:12px 19px;background:transparent;color:var(--paper);font-size:13px;font-weight:700;transition:background .2s,border .2s,color .2s}.btn:hover{border-color:var(--paper);background:var(--paper);color:var(--ink)}.btn-primary{background:var(--accent);border-color:var(--accent);color:var(--ink)}.btn-primary:hover{background:var(--paper);border-color:var(--paper)}.hidden,[hidden]{display:none!important}
+header{position:sticky;top:0;z-index:20;background:rgba(17,17,16,.93);backdrop-filter:blur(14px);border-bottom:1px solid #2e2e2b}.nav{height:72px;display:flex;justify-content:space-between;align-items:center;gap:25px}.brand{font-size:24px;font-weight:900;letter-spacing:-.09em;line-height:1}.brand em{color:var(--accent);font-style:normal}.nav-links{display:flex;gap:30px;align-items:center;font-size:13px;font-weight:600}.nav-links a{color:var(--muted);transition:color .2s}.nav-links a:hover{color:var(--paper)}.nav-links .nav-contact{color:var(--paper);border:1px solid var(--line);padding:9px 14px}.menu-toggle{display:none;background:none;color:var(--paper);border:1px solid var(--line);padding:8px 12px}
+.hero{padding-block:55px 0}.hero-top{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:25px}.hero-top .status{display:flex;align-items:center;gap:9px}.status-dot{height:7px;width:7px;background:var(--accent);border-radius:50%;box-shadow:0 0 15px #ff68436b}.hero-name{font-weight:900;font-size:clamp(57px,11.25vw,158px);letter-spacing:-.105em;line-height:.79;margin:0 0 33px;color:var(--paper);white-space:nowrap}.hero-name span{color:var(--accent)}.hero-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(25px,5vw,65px);align-items:stretch}.hero-copy{display:flex;flex-direction:column;justify-content:center;padding-block:15px 35px}.role{font-size:clamp(28px,3.6vw,53px);font-weight:750;line-height:1.02;letter-spacing:-.065em;margin:0 0 25px;max-width:520px}.role span{color:var(--muted)}.hero-copy p{max-width:430px;color:var(--muted);font-size:15px;margin:0 0 26px}.actions{display:flex;flex-wrap:wrap;gap:10px}.hero-frame{position:relative;min-height:305px;overflow:hidden;isolation:isolate;background:#242321;border:1px solid #393833;display:flex;align-items:center;justify-content:center}.hero-frame img{position:absolute;inset:0;z-index:1}.hero-frame:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 75% 30%,#7f392e 0,transparent 52%),linear-gradient(125deg,#292927 0,#131313 66%);opacity:.85;z-index:-1}.frame-grid{position:absolute;inset:22px;border:1px solid #ffffff26;display:grid;grid-template-columns:1fr 1fr 1fr;pointer-events:none}.frame-grid>i+ i{border-left:1px solid #ffffff10}.frame-caption{position:absolute;left:30px;bottom:29px;color:#d6d0c7;font-size:11px;letter-spacing:.12em;text-transform:uppercase;z-index:2;background:#151515b3;padding:6px 8px}.frame-index{position:absolute;top:28px;right:30px;font-size:11px;letter-spacing:.14em;color:#ddd5ca;z-index:2}.hero-mark{line-height:.82;font-size:clamp(75px,15vw,210px);font-weight:900;letter-spacing:-.15em;transform:rotate(-8deg);color:#e9dfd4;opacity:.85;margin-left:-12px}.hero-mark span{color:var(--accent)}.hero-bottom{margin-top:32px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px;padding-block:17px}.hero-bottom a{display:flex;gap:8px;align-items:center;color:var(--muted)}.hero-bottom a:hover{color:var(--paper)}
+.work{padding-block:100px 105px}.section-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:30px}.section-top p{max-width:255px;color:var(--muted);margin:0;font-size:14px}.filters{display:flex;gap:7px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:22px}.filter{background:transparent;border:1px solid var(--line);color:var(--muted);padding:9px 13px;font-size:12px;font-weight:600}.filter:hover{color:var(--paper);border-color:var(--muted)}.filter[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--paper)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 17px}.project{border:0;background:none;color:inherit;display:block;text-align:left;padding:0;min-width:0}.project.featured{grid-column:1/-1}.project-art{position:relative;aspect-ratio:1.58;overflow:hidden;background:#272622;display:flex;justify-content:center;align-items:center;isolation:isolate;transition:transform .25s}.featured .project-art{aspect-ratio:2.75}.project:hover .project-art{transform:translateY(-3px)}.project-art img{position:absolute;inset:0;z-index:3;transition:transform .4s}.project:hover img{transform:scale(1.025)}.art-tag{position:absolute;top:16px;left:17px;background:rgba(17,17,16,.78);color:#eeeae3;padding:6px 9px;z-index:4;font-size:10px;text-transform:uppercase;letter-spacing:.11em}.art-base{width:100%;height:100%;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}.art-text{font-weight:900;color:#f2e9d8;letter-spacing:-.08em;font-size:clamp(42px,6.4vw,100px);line-height:.81;text-align:center;z-index:1;padding:18px}.art-text small{font-size:clamp(11px,1.1vw,16px);letter-spacing:.13em;display:block;margin:18px auto 0;line-height:1.2;font-weight:700}.sobaco{background:#d9d3c9}.sobaco .art-text{color:#1d1d1a;letter-spacing:-.12em}.sobaco:before{content:"";position:absolute;width:34%;height:135%;background:#c1baad;transform:rotate(27deg)}.motion{background:#32383a}.motion:before{content:"";position:absolute;width:140%;height:65%;background:repeating-linear-gradient(-13deg,#7b9ca0 0 2px,transparent 2px 23px);transform:rotate(-10deg);opacity:.5}.motion .art-text{color:#e7f0ed}.project-info{display:flex;justify-content:space-between;align-items:center;gap:15px;padding-block:13px 0}.project-info h3{font-size:clamp(19px,2.1vw,28px);letter-spacing:-.04em;line-height:1.05;margin:0 0 5px}.project-info p{color:var(--muted);margin:0;font-size:12px}.open-circle{width:39px;height:39px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:background .2s,color .2s;flex-shrink:0}.project:hover .open-circle{background:var(--accent);color:var(--ink);border-color:var(--accent)}
+.about{background:var(--paper);color:var(--ink);padding-block:90px}.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px}.about-intro{font-size:clamp(35px,4.5vw,63px);line-height:1.03;letter-spacing:-.065em;font-weight:800;margin:15px 0 25px}.about-intro span{color:#a2412c}.about-copy{font-size:16px;color:#514f4a;max-width:520px}.about-right{border-top:1px solid #bcb8b1}.about-row{display:grid;grid-template-columns:110px 1fr;gap:15px;padding-block:22px;border-bottom:1px solid #bcb8b1}.about-row .eyebrow{color:#6b665e}.about-row h3{font-size:19px;letter-spacing:-.04em;line-height:1.2;margin:0 0 4px}.about-row p{font-size:13px;color:#514f4a;margin:0 0 13px}.about-row p:last-child{margin-bottom:0}.skill-list{display:flex;gap:6px;flex-wrap:wrap}.skill{border:1px solid #c3bfb7;padding:5px 8px;font-size:12px;line-height:1.3}
+.contact{padding-block:90px 35px}.contact-heading{font-size:clamp(58px,10.5vw,147px);font-weight:900;line-height:.83;letter-spacing:-.095em;margin:20px 0 36px}.contact-row{display:flex;justify-content:space-between;align-items:flex-end;gap:25px}.contact-row p{color:var(--muted);max-width:380px;margin:0}.contact-actions{display:flex;gap:8px;flex-wrap:wrap}.footer{display:flex;justify-content:space-between;gap:15px;padding-top:20px;border-top:1px solid var(--line);margin-top:65px;color:var(--muted);font-size:11px}
+dialog{border:1px solid #494640;background:#1c1b19;color:var(--paper);width:min(730px,calc(100% - 32px));max-height:85vh;padding:0;overflow:auto}dialog::backdrop{background:#090909d9;backdrop-filter:blur(8px)}.dialog-inner{padding:clamp(20px,4.5vw,45px)}.dialog-close{display:block;margin-left:auto;background:transparent;color:var(--paper);border:1px solid var(--line);padding:8px 12px;line-height:1.2}.dialog-title{font-size:clamp(38px,6vw,64px);letter-spacing:-.07em;line-height:.92;margin:12px 0 20px}.dialog-description{color:#c8c3ba;max-width:560px}.dialog-media{width:100%;aspect-ratio:16/9;background:#131312;margin:22px 0;object-fit:contain}.dialog-note{border-top:1px solid var(--line);padding-top:12px;color:var(--muted);font-size:12px}.dialog-details{display:grid;gap:8px;margin-top:22px}.detail-line{display:flex;gap:15px;justify-content:space-between;padding:8px 0;border-bottom:1px solid var(--line);font-size:13px}.detail-line span:first-child{color:var(--muted)}
+@media(max-width:780px){.nav{height:65px}.nav-links{gap:15px}.hero{padding-top:42px}.hero-name{font-size:clamp(51px,11.7vw,110px);margin-bottom:22px}.hero-body{grid-template-columns:1fr;gap:21px}.hero-copy{padding:0}.hero-frame{min-height:250px}.hero-bottom{margin-top:22px}.work{padding-block:70px}.section-top{display:block}.section-top p{margin-top:13px}.about{padding-block:65px}.about-grid{grid-template-columns:1fr;gap:35px}.contact{padding-top:65px}.contact-row{display:block}.contact-actions{margin-top:25px}.footer{margin-top:45px}.featured .project-art{aspect-ratio:1.7}}
+@media(max-width:520px){.nav-links{display:none;position:absolute;top:65px;left:0;right:0;padding:18px var(--pad);background:#181817;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.menu-toggle{display:block}.hero-top{align-items:flex-start;font-size:10px;gap:8px;margin-bottom:20px}.hero-top .eyebrow{font-size:9px}.hero-name{font-size:clamp(49px,12.5vw,65px);letter-spacing:-.1em}.hero-frame{min-height:215px}.hero-bottom .eyebrow{font-size:9px}.project-grid{grid-template-columns:1fr;gap:25px}.project-art,.featured .project-art{aspect-ratio:1.65}.about-row{grid-template-columns:90px 1fr;gap:12px}.contact-heading{font-size:clamp(53px,13.1vw,82px)}.footer{flex-direction:column}.art-text{font-size:clamp(50px,12vw,82px)}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Phase 2 — cinematic minimal editorial */
+:root{--ink:#151514;--panel:#1b1b19;--paper:#efede8;--muted:#a6a39b;--line:#373632;--accent:#e58d6b;--max:1260px;--pad:clamp(24px,5.4vw,75px)}
+body{font-family:Arial,Helvetica,sans-serif}
+header{background:rgba(21,21,20,.97);border-color:#292824}
+.nav{height:76px}.brand{font-size:25px;letter-spacing:-.07em}.nav-links{gap:35px}.nav-links .nav-contact{padding:10px 16px;border-color:#4b4842}.nav-links a{font-weight:500;font-size:14px}
+.hero{padding-block:clamp(36px,5vw,70px) 0}
+.hero-top{border-bottom:1px solid var(--line);padding-bottom:15px;margin-bottom:26px}
+.hero-top .eyebrow{font-size:10px;letter-spacing:.15em}
+.hero-body{grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(28px,4.4vw,62px);align-items:stretch}
+.hero-copy{padding:30px 0 26px;justify-content:center}
+.hero-name{font-size:clamp(58px,8.4vw,117px);line-height:.81;letter-spacing:-.096em;margin:0 0 31px;white-space:normal}
+.role{font-size:clamp(22px,2.8vw,38px);max-width:470px;line-height:1.12;letter-spacing:-.055em;font-weight:700;margin-bottom:17px}
+.role span{color:#b8b4ad}
+.hero-copy p{font-size:15px;line-height:1.65;max-width:400px;margin-bottom:27px}
+.btn{gap:17px;border-radius:2px;padding:13px 17px;font-size:13px;font-weight:650;min-height:46px}.btn-primary{color:#161513}
+.hero-frame{min-height:470px;aspect-ratio:4/4.5;background:#242320;border-color:#393833;overflow:hidden}
+.hero-frame:before{background:radial-gradient(ellipse at 75% 20%,#815540 0%,transparent 58%),linear-gradient(135deg,#38332b,#1f1f1d 70%);opacity:.85}
+.hero-mark{font-size:clamp(112px,19vw,240px);font-family:Georgia,serif;letter-spacing:-.13em;font-weight:400;transform:none;opacity:.8;margin-left:-12px;color:#d2c6b6}
+.hero-mark span{color:var(--accent)}
+.frame-grid{inset:22px;border-color:#ffffff24;grid-template-columns:1fr}.frame-grid>i{display:none}
+.frame-caption{left:32px;bottom:30px;background:transparent;font-size:10px;letter-spacing:.12em;color:#d7c7b3;padding:0}
+.work{padding-top:clamp(82px,9vw,125px);padding-bottom:100px}
+.section-top{align-items:flex-end;margin-bottom:30px}.section-top p{max-width:230px;text-align:right;line-height:1.5}
+.section-heading{font-size:clamp(44px,6.6vw,82px);letter-spacing:-.07em;font-weight:750}
+.filters{padding-bottom:18px;gap:8px;margin-bottom:25px}.filter{border:1px solid #45423d;border-radius:2px;color:#b0aca5;padding:10px 13px;font-size:12px;font-weight:500}
+.filter[aria-pressed=true]{background:var(--paper);border-color:var(--paper);color:var(--ink)}
+.project-grid{gap:33px 20px}.project .project-art{aspect-ratio:1.58}.project.featured .project-art{aspect-ratio:2.55}
+.project-art{border-radius:2px}.project-info{padding-top:15px}.project-info h3{font-size:clamp(21px,2.1vw,27px);font-weight:650;letter-spacing:-.045em}.project-info p{font-size:12px;line-height:1.5}
+.art-tag{font-size:9px;letter-spacing:.08em;background:#171715a8;padding:5px 8px}.open-circle{height:36px;width:36px}
+
+.sobaco{background:#c8c1b6}.motion{background:#444b4b}
+.about{background:#e9e5dd;padding-block:94px}.about-intro{font-size:clamp(38px,4.2vw,62px)}.about-intro span{color:#8a4c37}
+.contact{padding-block:95px 35px}.contact-heading{font-size:clamp(48px,9vw,130px);letter-spacing:-.087em;line-height:.87;font-weight:800}
+@keyframes enter-soft{from{opacity:.2;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.hero-copy,.hero-frame{animation:enter-soft .65s ease-out both}.hero-frame{animation-delay:.06s}
+@media(max-width:900px){.hero-frame{min-height:390px;aspect-ratio:4/4.5}.hero-copy{padding-block:20px}.hero-name{font-size:clamp(56px,8.4vw,78px)}}
+@media(max-width:780px){.nav{height:65px}.nav-links{gap:18px}.hero{padding-top:35px}.hero-body{grid-template-columns:1fr;gap:26px}.hero-copy{padding:8px 0 0}.hero-name{font-size:clamp(66px,13.5vw,110px);margin-bottom:24px}.role{font-size:clamp(26px,5.3vw,37px)}.hero-frame{aspect-ratio:1.45;min-height:0}.hero-mark{font-size:clamp(126px,28vw,240px)}.section-top p{text-align:left;margin-top:10px}.work{padding-block:70px}.project.featured .project-art{aspect-ratio:1.85}.about{padding-block:64px}.contact{padding-top:64px}}
+@media(max-width:520px){.hero-top{margin-bottom:19px}.hero-name{font-size:clamp(56px,15vw,78px)}.hero-frame{aspect-ratio:1.18}.hero-mark{font-size:clamp(120px,34vw,175px)}.role{margin-bottom:13px}.hero-copy p{font-size:14px;margin-bottom:20px}.hero-frame .frame-grid{inset:15px}.frame-caption{left:23px;bottom:22px}.nav-links{gap:14px}.project .project-art,.project.featured .project-art{aspect-ratio:1.55}.contact-heading{font-size:clamp(48px,11.4vw,66px)}}
+@media(prefers-reduced-motion:reduce){.hero-copy,.hero-frame{animation:none!important}}
+
+
+/* Creative work collections */
+.edits{background:#2c2926}
+.edits:before{content:"";position:absolute;inset:12%;border:1px solid #e7b19255;background:repeating-linear-gradient(0deg,transparent 0 38px,#e7b19212 38px 39px);transform:rotate(-7deg)}
+.edits .art-text{color:#e9d1be;letter-spacing:-.07em;line-height:.82}
+.posters{background:#d1b59f}
+.posters:before{content:"";position:absolute;width:50%;height:120%;background:#ad6e53;transform:rotate(-25deg);opacity:.55}
+.posters .art-text{color:#272421;line-height:.82}
+.collection-media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:22px}
+.collection-media.video-collection{grid-template-columns:1fr}
+.collection-item{margin:0;min-width:0;border:1px solid var(--line);background:#161615}
+.collection-item img{display:block;max-height:540px;object-fit:contain;width:100%;height:auto}
+.collection-item video{display:block;width:100%;height:auto;max-height:65vh;background:#111}
+@media(max-width:520px){.collection-media{grid-template-columns:1fr}}
+
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a class="brand" href="#home" aria-label="Maxblo home">MAXBLO<em>.</em></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+<nav id="navigation" class="nav-links" aria-label="Main navigation">
+<a href="#work">Work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+</nav>
+</div>
+</header>
+<main id="home">
+<section class="hero wrap" aria-labelledby="hero-title">
+<div class="hero-top">
+<div class="eyebrow status">Creative portfolio</div>
+<span class="eyebrow muted">Kuala Lumpur, Malaysia</span>
+</div>
+<div class="hero-body">
+<div class="hero-copy">
+<h1 class="hero-name" id="hero-title">MAHMUD<br>ZUHDY<span>.</span></h1>
+<h2 class="role">Multimedia designer <span>&amp; visual storyteller.</span></h2>
+<p>Creating visual experiences through graphic design, video editing and motion graphics.</p>
+<div class="actions">
+<a class="btn btn-primary" href="#work">Explore my work <span class="arrow" aria-hidden="true">↘</span></a>
+<button class="btn" id="showreel-button">Showreel <span aria-hidden="true">▶</span></button>
+</div>
+</div>
+<div class="hero-frame">
+<div class="frame-grid" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="hero-mark" aria-hidden="true">MZ<span>.</span></div>
+<img data-asset="portrait.jpg" alt="Portrait of Mahmud Zuhdy" hidden>
+<span class="frame-caption" id="portrait-caption">Portrait / cover placeholder</span>
+
+</div>
+</div>
+
+</section>
+<section class="work wrap" id="work" aria-labelledby="work-title">
+<div class="section-top">
+<h2 class="section-heading" id="work-title">Selected work<span class="accent">.</span></h2>
+<p>Graphic design, video editing and motion graphics.</p>
+</div>
+<div class="filters" aria-label="Filter projects">
+<button class="filter" data-filter="all" aria-pressed="true">All work</button>
+<button class="filter" data-filter="design" aria-pressed="false">Graphic design</button>
+<button class="filter" data-filter="video" aria-pressed="false">Video editing</button>
+<button class="filter" data-filter="motion" aria-pressed="false">Motion graphics</button>
+</div>
+<div class="project-grid" id="project-grid">
+<button class="project" data-id="videos" data-category="video" aria-label="View edited videos collection">
+<div class="project-art"><div class="art-base edits"><div class="art-text">EDITED<br>VIDEOS<small>VISUAL STORYTELLING</small></div></div><img data-asset="edited-videos.jpg" alt="Edited videos collection cover" hidden><span class="art-tag">Cover placeholder</span></div>
+<div class="project-info"><div><h3>Edited Videos</h3><p>Video editing · Content creation</p></div><span class="open-circle" aria-hidden="true">↗</span></div>
+</button>
+<button class="project" data-id="posters" data-category="design" aria-label="View poster design collection">
+<div class="project-art"><div class="art-base posters"><div class="art-text">POSTER<br>DESIGN<small>LAYOUT · TYPOGRAPHY · VISUALS</small></div></div><img data-asset="poster-01.jpg" alt="Poster design collection cover" hidden><span class="art-tag">Cover placeholder</span></div>
+<div class="project-info"><div><h3>Poster Designs</h3><p>Graphic design · Visual communication</p></div><span class="open-circle" aria-hidden="true">↗</span></div>
+</button>
+<button class="project" data-id="sobaco" data-category="design" aria-label="View SOBACO magazine project">
+<div class="project-art"><div class="art-base sobaco"><div class="art-text">SOBACO.<small>FASHION EDITORIAL</small></div></div><img data-asset="sobaco.jpg" alt="SOBACO magazine preview" hidden><span class="art-tag">Cover placeholder</span></div>
+<div class="project-info"><div><h3>SOBACO Magazine</h3><p>Editorial design · Fashion branding</p></div><span class="open-circle" aria-hidden="true">↗</span></div>
+</button>
+<button class="project" data-id="motion" data-category="motion" aria-label="View motion graphics project">
+<div class="project-art"><div class="art-base motion"><div class="art-text">IN<br>MOTION<small>2D MOTION GRAPHICS</small></div></div><img data-asset="motion.jpg" alt="Motion graphics project preview" hidden><span class="art-tag">Cover placeholder</span></div>
+<div class="project-info"><div><h3>Motion Graphics</h3><p>2D animation · Visual storytelling</p></div><span class="open-circle" aria-hidden="true">↗</span></div>
+</button>
+</div>
+</section>
+<section class="about" id="about" aria-labelledby="about-title">
+<div class="wrap about-grid">
+<div>
+<span class="eyebrow">About me</span>
+<h2 class="about-intro" id="about-title">Hi, I'm Zuhdy.<br><span>Always in the making.</span></h2>
+<p class="about-copy">I'm an Interactive Multimedia Design student at UniKL MIIT and a creative exploring the intersection of design, video production and technology. I enjoy turning ideas into visuals that communicate, entertain and connect.</p>
+<p class="about-copy">My work ranges from poster and editorial design to video editing and motion graphics.</p>
+</div>
+<div class="about-right">
+<div class="about-row"><div class="eyebrow">Education</div><div><h3>Bachelor in Interactive Multimedia Design</h3><p>Universiti Kuala Lumpur MIIT · Currently studying</p><h3>Diploma in Multimedia</h3><p>Completed</p></div></div>
+<div class="about-row"><div class="eyebrow">Focus</div><div><h3>Creative &amp; Multimedia</h3><p>Content creation, video editing, motion graphics and graphic design.</p></div></div>
+<div class="about-row"><div class="eyebrow">Tools</div><div class="skill-list"><span class="skill">After Effects</span><span class="skill">Illustrator</span><span class="skill">CapCut</span><span class="skill">Unity</span><span class="skill">Blender</span><span class="skill">Adobe Animate</span></div></div>
+</div>
+</div>
+</section>
+<section class="contact wrap" id="contact" aria-labelledby="contact-title">
+<span class="eyebrow accent">Contact</span>
+<h2 class="contact-heading" id="contact-title">LET'S MAKE<br>SOMETHING<span class="accent">.</span></h2>
+<div class="contact-row">
+<p>Interested in a creative collaboration, video project or design opportunity? Let's connect.</p>
+<div class="contact-actions">
+<a class="btn btn-primary" href="https://github.com/mahmudzuhdy" target="_blank" rel="noopener">GitHub profile <span aria-hidden="true">↗</span></a>
+<a class="btn hidden" id="email-link">Email <span aria-hidden="true">↗</span></a>
+<a class="btn hidden" id="instagram-link" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a>
+<a class="btn hidden" id="resume-link" download>Download CV <span aria-hidden="true">↓</span></a>
+</div>
+</div>
+<footer class="footer"><span>© 2026 Mahmud Zuhdy · MAXBLO</span><a href="#home">Back to top ↑</a></footer>
+</section>
+</main>
+<dialog id="project-dialog" aria-labelledby="dialog-title">
+<div class="dialog-inner">
+<button class="dialog-close" aria-label="Close project details">Close ×</button>
+<span class="eyebrow accent" id="dialog-category"></span>
+<h2 class="dialog-title" id="dialog-title"></h2>
+<p class="dialog-description" id="dialog-description"></p>
+<div id="dialog-media-slot"></div>
+<div class="dialog-details" id="dialog-details"></div>
+<p id="dialog-note" class="dialog-note"></p>
+</div>
+</dialog>
+<script>
+// PERSONALISE THESE DETAILS. Leave blank until you are ready to publish them.
+const PROFILE = {
+  email: "",
+  instagram: "", // e.g. "https://www.instagram.com/yourusername/"
+  resume: "", // upload resume.pdf to GitHub and set this to "resume.pdf"
+  showreel: "" // upload showreel.mp4 and set this to "showreel.mp4"
+};
+// Images can be added simply by uploading a JPG with the filename shown below,
+// into the same repository folder as index.html. No HTML edits are required.
+// portrait.jpg, edited-videos.jpg, poster-01.jpg, sobaco.jpg, motion.jpg
+// Poster gallery: upload poster-01.jpg through poster-06.jpg.
+// Edited video gallery: upload edited-video-01.mp4 through edited-video-04.mp4.
+// Optional: use a video thumbnail named edited-videos.jpg for the video collection.
+const PROJECTS = {
+  videos:{title:"Edited Videos",category:"Video editing / Content creation",description:"A collection of my edited videos, exploring storytelling, pacing and visual communication.",details:[["Type","Edited video collection"]],image:"edited-videos.jpg",collectionType:"video",media:["edited-video-01.mp4","edited-video-02.mp4","edited-video-03.mp4","edited-video-04.mp4"]},
+  posters:{title:"Poster Designs",category:"Graphic design / Posters",description:"A collection of poster designs exploring composition, typography, colour and visual communication.",details:[["Type","Poster collection"]],image:"poster-01.jpg",collectionType:"image",media:["poster-01.jpg","poster-02.jpg","poster-03.jpg","poster-04.jpg","poster-05.jpg","poster-06.jpg"]},
+  sobaco:{title:"SOBACO Magazine",category:"Graphic design / Editorial",description:"A fashion editorial magazine project exploring the identity of SOBACO, a local fashion brand, through layout, typography and visual storytelling.",details:[["Type","Magazine / editorial"],["Focus","Brand identity, layout, typography"]],image:"sobaco.jpg",video:""},
+  motion:{title:"Motion Graphics",category:"Motion & video",description:"A 2D motion graphics project exploring a dramatic sequence of heavy rain, dam release and flooding through animated visual storytelling.",details:[["Type","Motion graphics"],["Tools","Adobe After Effects"]],image:"motion.jpg",video:""},
+};
+const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('.nav-links');
+menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+document.querySelectorAll('.filter').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.project').forEach(p=>{p.hidden=!(b.dataset.filter==='all'||p.dataset.category.split(' ').includes(b.dataset.filter));});}));
+function showImage(img,onLoad){const probe=new Image();probe.onload=()=>{img.src=probe.src;img.hidden=false;if(onLoad)onLoad();};probe.src=img.dataset.asset;}
+document.querySelectorAll('img[data-asset]').forEach(img=>showImage(img,()=>{const label=img.parentElement.querySelector('.art-tag');if(label)label.hidden=true;if(img.dataset.asset==='portrait.jpg')document.getElementById('portrait-caption').hidden=true;}));
+const dialog=document.getElementById('project-dialog'),slot=document.getElementById('dialog-media-slot'),note=document.getElementById('dialog-note'),detailBox=document.getElementById('dialog-details');
+function setDialog(c,title,description,details){document.getElementById('dialog-category').textContent=c;document.getElementById('dialog-title').textContent=title;document.getElementById('dialog-description').textContent=description;slot.replaceChildren();detailBox.replaceChildren();note.textContent="";details.forEach(([label,value])=>{const line=document.createElement('div');line.className='detail-line';const a=document.createElement('span'),b=document.createElement('span');a.textContent=label;b.textContent=value;line.append(a,b);detailBox.append(line);});}
+function addVideo(path,caption){const v=document.createElement('video');v.className='dialog-media';v.controls=true;v.playsInline=true;v.preload='metadata';v.src=path;v.setAttribute('aria-label',caption);v.addEventListener('error',()=>{v.remove();note.textContent='Video is unavailable. Check that the file has been uploaded.';});slot.append(v);}
+function showCollection(item){
+  const gallery=document.createElement('div');gallery.className='collection-media'+(item.collectionType==='video'?' video-collection':'');
+  slot.append(gallery);note.textContent='Media will be added here.';
+  item.media.forEach((path,index)=>{
+    const card=document.createElement('figure');card.className='collection-item';card.hidden=true;gallery.append(card);
+    const isVideo=item.collectionType==='video',media=document.createElement(isVideo?'video':'img');
+    const caption=item.title+' '+(index+1);
+    const ready=()=>{if(!slot.contains(gallery))return;card.hidden=false;note.textContent='';};
+    media.addEventListener(isVideo?'loadedmetadata':'load',ready,{once:true});
+    media.addEventListener('error',()=>card.remove(),{once:true});
+    if(isVideo){media.controls=true;media.playsInline=true;media.preload='metadata';media.setAttribute('aria-label',caption);}
+    else{media.alt=caption;media.decoding='async';}
+    card.append(media);media.src=path;
+  });
+}
+document.querySelectorAll('.project').forEach(p=>p.addEventListener('click',()=>{
+  const item=PROJECTS[p.dataset.id];setDialog(item.category,item.title,item.description,item.details);
+  if(item.media){showCollection(item);}
+  else if(item.video){addVideo(item.video,item.title);}
+  else{const cover=p.querySelector('img');if(!cover.hidden){const im=document.createElement('img');im.className='dialog-media';im.src=cover.src;im.alt=cover.alt;slot.append(im);}else{note.textContent='Project photos and media will be added here.';}}
+  dialog.showModal();
+}));
+document.getElementById('showreel-button').addEventListener('click',()=>{setDialog("Motion & video","Showreel",PROFILE.showreel?"A selection of my video and motion work.":"My creative showreel will be added here.",[]);if(PROFILE.showreel)addVideo(PROFILE.showreel,"MAXBLO showreel");dialog.showModal();});
+dialog.querySelector('.dialog-close').addEventListener('click',()=>dialog.close());dialog.addEventListener('click',e=>{if(e.target===dialog)dialog.close();});dialog.addEventListener('close',()=>slot.replaceChildren());
+function enableLink(id,url){if(url){const a=document.getElementById(id);a.href=url;a.classList.remove('hidden');}}
+enableLink('email-link',PROFILE.email?'mailto:'+PROFILE.email:'');enableLink('instagram-link',PROFILE.instagram);enableLink('resume-link',PROFILE.resume);
+</script>
+</body>
+</html>
