@@ -130,7 +130,7 @@ header{background:rgba(21,21,20,.97);border-color:#292824}
 <div class="project-info"><div><h3>Edited Videos</h3><p>Video editing · Content creation</p></div><span class="open-circle" aria-hidden="true">↗</span></div>
 </button>
 <button class="project" data-id="posters" data-category="design" aria-label="View poster design collection">
-<div class="project-art"><div class="art-base posters"><div class="art-text">POSTER<br>DESIGN<small>LAYOUT · TYPOGRAPHY · VISUALS</small></div></div><img data-asset="poster-01.jpg" alt="Poster design collection cover" hidden><span class="art-tag">Cover placeholder</span></div>
+<div class="project-art"><div class="art-base posters"><div class="art-text">POSTER<br>DESIGN<small>LAYOUT · TYPOGRAPHY · VISUALS</small></div></div><img data-asset="poster-01.jpeg" alt="Poster design collection cover" hidden><span class="art-tag">Cover placeholder</span></div>
 <div class="project-info"><div><h3>Poster Designs</h3><p>Graphic design · Visual communication</p></div><span class="open-circle" aria-hidden="true">↗</span></div>
 </button>
 <button class="project" data-id="sobaco" data-category="design" aria-label="View SOBACO magazine project">
@@ -170,7 +170,7 @@ header{background:rgba(21,21,20,.97);border-color:#292824}
 <a class="btn hidden" id="resume-link" download>Download CV <span aria-hidden="true">↓</span></a>
 </div>
 </div>
-<footer class="footer"><span>© 2026 Mahmud Zuhdy · MAXBLO</span><a href="#home">Back to top ↑</a></footer>
+<footer class="footer"><span>© 2027 Mahmud Zuhdy · MAXBLO</span><a href="#home">Back to top ↑</a></footer>
 </section>
 </main>
 <dialog id="project-dialog" aria-labelledby="dialog-title">
@@ -200,7 +200,17 @@ const PROFILE = {
 // Optional: use a video thumbnail named edited-videos.jpg for the video collection.
 const PROJECTS = {
   videos:{title:"Edited Videos",category:"Video editing / Content creation",description:"A collection of my edited videos, exploring storytelling, pacing and visual communication.",details:[["Type","Edited video collection"]],image:"edited-videos.jpg",collectionType:"video",media:["edited-video-01.mp4","edited-video-02.mp4","edited-video-03.mp4","edited-video-04.mp4"]},
-  posters:{title:"Poster Designs",category:"Graphic design / Posters",description:"A collection of poster designs exploring composition, typography, colour and visual communication.",details:[["Type","Poster collection"]],image:"poster-01.jpg",collectionType:"image",media:["poster-01.jpg","poster-02.jpg","poster-03.jpg","poster-04.jpg","poster-05.jpg","poster-06.jpg"]},
+  posters:{
+  title:"Poster Designs",
+  category:"Graphic Design",
+  description:"A collection of my poster designs.",
+  details:[["Type","Poster Collection"]],
+  image:"poster-01.jpeg",
+  collectionType:"image",
+  media:Array.from({length:12},(_,i)=>
+    "poster-"+String(i+1).padStart(2,"0")+".jpeg"
+  )
+},
   sobaco:{title:"SOBACO Magazine",category:"Graphic design / Editorial",description:"A fashion editorial magazine project exploring the identity of SOBACO, a local fashion brand, through layout, typography and visual storytelling.",details:[["Type","Magazine / editorial"],["Focus","Brand identity, layout, typography"]],image:"sobaco.jpg",video:""},
   motion:{title:"Motion Graphics",category:"Motion & video",description:"A 2D motion graphics project exploring a dramatic sequence of heavy rain, dam release and flooding through animated visual storytelling.",details:[["Type","Motion graphics"],["Tools","Adobe After Effects"]],image:"motion.jpg",video:""},
 };
